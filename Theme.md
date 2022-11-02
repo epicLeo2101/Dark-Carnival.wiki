@@ -9,4 +9,17 @@ The question I asked myself to get to the conclusion of my level are: <br/><br/>
 **Where is this place in the world?** <br/>
                   This place takes place in 
 
+What happened here recently?
+What is about to happen?
+What should the player be on the lookout for?
+What here is powerful or valuable?
+Who’s really in control here?
+What here is not what it appears to be?
+
+What rooms do this area normally contain? 
+[Where is the toilet?Links to an external site.](https://www.nextleveldesign.org/index.php?/content/articles/do-your-research-where%E2%80%99s-the-toilet-max-pears-r37/)
+How do people interact with this location before the player arrives?
+How does it connect to other spaces? 
+What is its architectural style?
+
 
