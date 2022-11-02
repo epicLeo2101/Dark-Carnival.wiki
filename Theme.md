@@ -1,5 +1,5 @@
 [edit]<br/>
-To begin I need to establish a central theme. To get the player to be emersed and engaged in my level. Thus, I made a moldboard showcasing the starting idea of the level. I even looked into some WAD's to convey my <br/>
+To begin I need to establish a central theme. To get the player to be emersed and engaged in my level. Thus, I made a moldboard showcasing the starting idea of the level. I even looked into some WAD's to convey my theme. Although I may make my own. [edit this later]<br/>
 ## Mood Board <br/>
 [picture] <br/>
 [explanation]<br/><br/>
