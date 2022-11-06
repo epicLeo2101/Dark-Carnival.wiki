@@ -10,28 +10,28 @@ The feeling I like to express and show with the environment to the player is an 
 The question I asked myself to get to the conclusion of my level are: <br/><br/>
 
 **Where is this place in the world?** <br/>
-Somewhere distant from the city. Most likely a small town.
+_Somewhere distant from the city._ Most likely a small town.
 
 **What happened here recently?**<br/>
-A fun carnival turns horror.
+_A fun carnival turns horror._
 
 **What should the player be on the lookout** for?<br/>
-Demon killer clowns and deadly various games.
+_Demon killer clowns and deadly various games._
 
 **Who’s really in control here?**<br/>
-The Ringmaster. Turn wicked.
+_The Ringmaster. Turn wicked._
 
 **What rooms does this area normally contain?**<br/>
-Games, toys, decorations, food equipment, and employee rooms.
+_Games, toys, decorations, food equipment, and employee rooms._
 
 **Where is the toilet?** <br/>
-Outside. (outhouse)
+_Outside. (outhouse)_
 
 **How do people interact with this location before the player arrives?**<br/>
-Play games, watch performances, eat food, and go on rides!
+_Play games, watch performances, eat food, and go on rides!_
 
-**What is its architectural style?**<br/><br/>
-Tents, boxes, and wheels.
+**What is its architectural style?**<br/>
+_Tents, boxes, and wheels.<br/>_
 
 I want my player to feel like a **terrified Hero!** 
 
