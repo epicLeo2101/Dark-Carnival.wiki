@@ -1,9 +1,21 @@
-[edit you may need to change it because you may either going to kill your baby or have the proper WAD's] <br/> 
 ## WAD's <br/>
 These are the WADs I'll be using for my single-player map. These are the WAD's will help me make a deadly fun Carnival.<br/><br/>
 
-* [qteamwad](https://www.quaddicted.com/files/wads/qteamwad.zip)<br/>
+**Download**
+* [qteamwad](https://www.quaddicted.com/files/wads/qteamwad.zip)  <br/>
 * [2kell_wads](https://www.quaddicted.com/files/wads/2kell_wads.zip)<br/>
 * [artworks](https://www.quaddicted.com/files/wads/artworks.zip)<br/>
 * [blood_tiles](https://www.quaddicted.com/files/wads/blood_tiles.zip)<br/>
-* [Blood_transparent](https://www.quaddicted.com/files/wads/blood_transparent.zip)
+* [Blood_transparent](https://www.quaddicted.com/files/wads/blood_transparent.zip) <br/>
+* [23Alice_32](https://www.quaketastic.com/files/texture_wads/%23Alice_32.zip)
+
+**Preview**<br/>
+* [qteamwad](https://www.quaddicted.com/files/wads/qteamwad.zip_qteam.wad.jpg)<br/>
+* [2kell_wads](https://www.quaddicted.com/files/wads/2kell_wads.zip_apoc.wad.jpg)<br/>
+* [artworks](https://www.quaddicted.com/files/wads/artworks.zip_artworks.wad.jpg)<br/>
+* [blood_tiles](https://www.quaddicted.com/files/wads/blood_tiles.zip_tiles.wad.jpg)<br/>
+* [Blood_transparent](https://www.quaddicted.com/files/wads/blood_transparent.zip_qb_trans.wad.jpg)<br/>
+* [23Alice_32](https://www.quaddicted.com/files/wads/alice_tex.rar_alice.wad.jpg)
+
+## I'll be using
+
