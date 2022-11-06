@@ -1,5 +1,5 @@
 ## WAD's <br/>
-These are the WADs I'll be using for my single-player map. These are the WAD's will help me make a deadly fun Carnival.<br/><br/>
+These are the WADs I'll be using for my single-player map. <br/><br/>
 
 **Download**
 * [qteamwad](https://www.quaddicted.com/files/wads/qteamwad.zip)  <br/>
@@ -17,5 +17,6 @@ These are the WADs I'll be using for my single-player map. These are the WAD's w
 * [Blood_transparent](https://www.quaddicted.com/files/wads/blood_transparent.zip_qb_trans.wad.jpg)<br/>
 * [23Alice_32](https://www.quaddicted.com/files/wads/alice_tex.rar_alice.wad.jpg)
 
-## I'll be using
+## Utilize WAD's <br/>
+These are the WAD's will help me make a deadly fun Carnival, Shown below. <br/>
 
