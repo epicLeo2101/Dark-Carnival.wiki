@@ -7,7 +7,7 @@ To begin I need to establish a central theme. To get the player to be emersed an
 The feeling I like to express and show with the environment to the player is an eerie familiarity. We all recognize a carnival. It is always happy and sheer. Yet let's place our hero in one, but infested with monsters and demons. Having fun slaughtering demons in a Carnival only seems fitting. <br/><br/>
 
 ## Key Questions
-The question I asked myself to get to the conclusion of my level are: <br/><br/>
+The question I asked myself to get to have an idea what it may be.: <br/><br/>
 
 **Where is this place in the world?** <br/>
 _Somewhere distant from the city._ Most likely a small town.
