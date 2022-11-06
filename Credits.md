@@ -19,4 +19,6 @@ These are the WADs I'll be using for my single-player map. <br/><br/>
 
 ## Utilize WAD's <br/>
 These are the WAD's will help me make a deadly fun Carnival, Shown below. <br/>
+![WAD Sample](https://user-images.githubusercontent.com/91509500/200148803-034ebafa-38c9-4422-84d2-0e18e03e2117.jpg)
+
 
