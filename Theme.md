@@ -2,8 +2,9 @@
 To begin I need to establish a central theme. To get the player to be emersed and engaged in my level. Thus, I made a moldboard showcasing the starting idea of the level. I even looked into some WADs to convey my theme.<br/>
 ## Mood Board <br/>
  
-![Happy Horror](https://user-images.githubusercontent.com/91509500/200149385-26646d2f-e159-4061-b1fd-03e58fa5f1a8.jpg)
+![Happy Horror](https://user-images.githubusercontent.com/91509500/200149720-95a1ac81-8323-4d4f-b32f-3ca9d027a668.jpg)
 <br/>
+
 The feeling I like to express and show with the environment to the player is an eerie familiarity. We all recognize a carnival. It is always happy and sheer. Yet let's place our hero in one, but infested with monsters and demons. Having fun slaughtering demons in a Carnival only seems fitting. <br/><br/>
 
 The question I asked myself to get to the conclusion of my level are: <br/><br/>
