@@ -3,15 +3,16 @@ I'll pick these enemies for being animalistic looking. Except for the zombie and
 # Enemy Archetypes: 
 
 **Ranged:** An enemy that stands still and shoots at the player. <br/> <br/>
-
+[![image](https://user-images.githubusercontent.com/91509500/200202636-1211b7e9-fb5d-4264-88fb-bd31f0fecee1.png)](https://quake.fandom.com/wiki/Knight)
 
 **Melee:** An enemy that runs up close and attacks the player with a weapon. <br/> <br/>
 [![image](https://user-images.githubusercontent.com/91509500/200202404-031d95de-735a-4580-a61e-b5d698d858b7.png)](https://quake.fandom.com/wiki/Fiend)
 
 
 **Swarmer:** A small, close-range enemy with low hit points. Good in swarms. <br/> <br/>
-[![image](https://user-images.githubusercontent.com/91509500/200202585-63805a08-9d6f-4f94-957c-a71d312132fd.png)](https://quake.fandom.com/wiki/Zombie_(Q1)) [![image](https://user-images.githubusercontent.com/91509500/200202636-1211b7e9-fb5d-4264-88fb-bd31f0fecee1.png)](https://quake.fandom.com/wiki/Knight) [![image](https://user-images.githubusercontent.com/91509500/200202705-bc3f47dc-e66b-447b-bc2b-07a12f20190c.png)](https://quake.fandom.com/wiki/Rotfish)
+[![image](https://user-images.githubusercontent.com/91509500/200202585-63805a08-9d6f-4f94-957c-a71d312132fd.png)](https://quake.fandom.com/wiki/Zombie_(Q1)) [![image](https://user-images.githubusercontent.com/91509500/200202705-bc3f47dc-e66b-447b-bc2b-07a12f20190c.png)](https://quake.fandom.com/wiki/Rotfish)
 
 
 **Heavy:** A large enemy that stands still, takes lots of hits to kill, does lots of damage, and has both a ranged attack and a melee attack. <br/>
-
+[![image](https://user-images.githubusercontent.com/91509500/200202813-032dece3-97ea-46c2-bbf1-81cbf52ddf5b.png)](![image](https://user-images.githubusercontent.com/91509500/200202813-032dece3-97ea-46c2-bbf1-81cbf52ddf5b.png)) 
+[![image](https://user-images.githubusercontent.com/91509500/200202834-769a810d-af9d-4b73-a5a0-f3708b0687f0.png)](https://quake.fandom.com/wiki/Vore)
