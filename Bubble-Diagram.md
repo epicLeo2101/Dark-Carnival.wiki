@@ -3,7 +3,8 @@ I'll pick these enemies for being animalistic looking. Except for the zombie and
 # Enemy Archetypes: 
 
 **Ranged:** An enemy that stands still and shoots at the player. <br/> <br/>
-[![image](https://user-images.githubusercontent.com/91509500/200203029-7103fc80-afd7-411e-8ed6-3ff6e6ef618f.png)](https://quake.fandom.com/wiki/Scrag)
+[![image](https://user-images.githubusercontent.com/91509500/200203029-7103fc80-afd7-411e-8ed6-3ff6e6ef618f.png)](https://quake.fandom.com/wiki/Scrag) 
+[![image](https://user-images.githubusercontent.com/91509500/200203105-de3b9e97-423c-4659-9451-36f6cb23707d.png)](https://quake.fandom.com/wiki/Ogre)
 
 **Melee:** An enemy that runs up close and attacks the player with a weapon. <br/> <br/>
 [![image](https://user-images.githubusercontent.com/91509500/200202404-031d95de-735a-4580-a61e-b5d698d858b7.png)](https://quake.fandom.com/wiki/Fiend) [![image](https://user-images.githubusercontent.com/91509500/200202636-1211b7e9-fb5d-4264-88fb-bd31f0fecee1.png)](https://quake.fandom.com/wiki/Knight) [![image](https://user-images.githubusercontent.com/91509500/200202978-5d30a69e-34dd-4191-aa3e-0c9bd61bf3d5.png)](https://quake.fandom.com/wiki/Spawn)
