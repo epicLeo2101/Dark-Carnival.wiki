@@ -12,6 +12,28 @@ Here is where you can buy cotton candy, play games, see zombies on rides, and em
 ### Gameplay <br/>
 This will be the safe area for players to restock on health, ammo, and armor. Although all of the resources will be here only so the player must be resourceful. <br/><br/>
 # 3. Petting Zoo <br/>
-### Narrative >br/>
+### Narrative <br/>
+Going left will lead you to an area full of dangerous and exotic animals. To gack at how a simple cage can hold the beast. However, the Ringmaster doesn't seem pleased with your presence.<br/>
+### Gameplay <br/>
+Nothing will happen here just yet. Monsters will be behind bars for you to look at however, once the player comes back from the Carousel the cage will open. <br/> <br/>
+# 4. Carousel <br/>
+### Narrative <br/>
 
+### Gameplay <br/>
+[edit] <br/><br/>
+# 5. Dragon Wagon Ride <br/>
+### Narrative <br/>
+
+### Gameplay <br/>
+[edit] <br/><br/>
+# 6. Staff Area <br/>
+### Narrative <br/>
+
+### Gameplay <br/>
+[edit] <br/><br/>
+# 7. The Big Top <br/>
+### Narrative <br/>
+
+### Gameplay <br/>
+[edit] <br/>
  
