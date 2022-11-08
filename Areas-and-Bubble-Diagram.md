@@ -23,12 +23,12 @@ Seemingly an innocent ride for children to enjoy, but at a closer look. This Car
 At the carousel will have to be an arena fight of long-range foes shooting at the player. While; being on a spinning platform and only having the horses as cover. <br/><br/>
 # 5. Dragon Wagon Ride <br/>
 ### Narrative <br/>
-
+Heading the right side of the carnival will introduce you to a silly dragon ride leading to a cave. The line will be full for everyone who loves the goofy dragon ride, but the Ringmaster may change the ride's course.
 ### Gameplay <br/>
-[edit] <br/><br/>
+Another break for the player. So they can sit back and enjoy a moving platform when the switch is on. However, there will be some angry customers and employers for cutting the line. <br/><br/>
 # 6. Staff Area <br/>
 ### Narrative <br/>
-
+The ringmaster wanted to plunge you into the pit of Parana's, but the ride broke. The employers must be slacking off. The ride broke, and nowhere else to go but into the employee lounge. It is... quite normal, surprisingly.
 ### Gameplay <br/>
 [edit] <br/><br/>
 # 7. The Big Top <br/>
