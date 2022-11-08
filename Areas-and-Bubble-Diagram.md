@@ -1,1 +1,9 @@
-[edit]
+The bubble diagram will show the flow of my level and each part of the level will have interesting gameplay mechanical, environmental storytelling, or both. However, despite being numbered once the player goes into the lobby the player can go either left or right. To retrieve tickets for the entry of "The Big Top." <br/>
+![Bubble Diagram](https://user-images.githubusercontent.com/91509500/200451799-e2e5f373-c2a9-4f73-867d-99517fdd5b89.jpg) <br/>
+
+# 1. Entrance Line <br/>
+### Narrative <br/>
+You stumble in the woods into an absurdly long line. On the line are the undead waiting for who knows how long. Yet, once you reach the end of it there will be a clear view of the carnival. <br/>
+### Gameplay
+The starting point is safe and is meant to gain a build-up. The zombies use to make the line will be docile and not hostile. The ticket booth manager will not be so friendly and will attack. To get the player a little practice. However, the player can blow up the zombies if they like to. <br/>
+# 2. Calliope Lobby <
