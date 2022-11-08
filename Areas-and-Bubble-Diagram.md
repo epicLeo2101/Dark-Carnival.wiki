@@ -5,5 +5,13 @@ The bubble diagram will show the flow of my level and each part of the level wil
 ### Narrative <br/>
 You stumble in the woods into an absurdly long line. On the line are the undead waiting for who knows how long. Yet, once you reach the end of it there will be a clear view of the carnival. <br/>
 ### Gameplay
-The starting point is safe and is meant to gain a build-up. The zombies use to make the line will be docile and not hostile. The ticket booth manager will not be so friendly and will attack. To get the player a little practice. However, the player can blow up the zombies if they like to. <br/>
-# 2. Calliope Lobby <
+The starting point is safe and is meant to gain a build-up. The zombies use to make the line will be docile and not hostile. The ticket booth manager will not be so friendly and will attack. To get the player a little practice. However, the player can blow up the zombies if they like. <br/><br/>
+# 2. Calliope Lobby <br/>
+### Narrative <br/>
+Here is where you can buy cotton candy, play games, see zombies on rides, and employers behind booths. Having a Calliope as a landmark in the center of the area. <br/>
+### Gameplay <br/>
+This will be the safe area for players to restock on health, ammo, and armor. Although all of the resources will be here only so the player must be resourceful. <br/><br/>
+# 3. Petting Zoo <br/>
+### Narrative >br/>
+
+ 
