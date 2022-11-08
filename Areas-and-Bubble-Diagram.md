@@ -18,9 +18,9 @@ Going left will lead you to an area full of dangerous and exotic animals. To gac
 Nothing will happen here just yet. Monsters will be behind bars for you to look at however, once the player comes back from the Carousel the cage will open. <br/> <br/>
 # 4. Carousel <br/>
 ### Narrative <br/>
-
+Seemingly an innocent ride for children to enjoy, but at a closer look. This Carousel is decayed and disgusting to look at. Almost as if the horses were alive, impaled to connect the machinery.
 ### Gameplay <br/>
-[edit] <br/><br/>
+At the carousel will have to be an arena fight of long-range foes shooting at the player. While; being on a spinning platform and only having the horses as cover. <br/><br/>
 # 5. Dragon Wagon Ride <br/>
 ### Narrative <br/>
 
