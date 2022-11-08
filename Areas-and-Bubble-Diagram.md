@@ -30,10 +30,10 @@ Another break for the player. So they can sit back and enjoy a moving platform w
 ### Narrative <br/>
 The ringmaster wanted to plunge you into the pit of Parana's, but the ride broke. The employers must be slacking off. The ride broke, and nowhere else to go but into the employee lounge. It is... quite normal, surprisingly.
 ### Gameplay <br/>
-[edit] <br/><br/>
+There will be another arena with angry employers fighting in a cafeteria and a mechanic arena. With pools of slime and steam that can hurt the players if not careful. <br/><br/>
 # 7. The Big Top <br/>
 ### Narrative <br/>
-
+With both tickets, for you and your gun. You may now enter the tent to meet the Ringmaster in person, and he is not so happy to see you. This area will have a circular ring. Use to have animals balance on. Hoops, safety nets, and platforms will be elevated above. The spotlight will be shining in the middle of it all, with a crowd watching you.
 ### Gameplay <br/>
-[edit] <br/>
+This area will either be a big arena that will consist of 3 waves. To activate the horde, there will be 3 switches. The players will have to shoot the switch in order and survive. To kill the ringmaster or have the ringmaster be the boss fight. <br/>
  
