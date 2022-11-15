@@ -34,8 +34,16 @@ Secret: Underneath the water. There is a carousel with a power-up. When activate
 
 # Petting Zoo <br/>
 
+![Petting Zoo](https://user-images.githubusercontent.com/91509500/201820357-f5b0a46d-c3a7-4dfd-bd80-692f79e91fc4.png) <br/>
+
+**Walkthrough:** <br/>
 1. The player will enter here. Seeing a sign saying, "Cutie Babies" <br/>
 2. Entering the petting zoo will be a moment of calm. The players can look around and observe the monsters behind bars and fences. When the player wants to move on they swim up a waterfall. <br/>
 3. Entering the petting zoo will be a moment of calm. The players can look around and observe the monsters behind bars and fences. <br/>
 4. Unable to backtrack, the player is forced to venture fort. Witnessing cages being open seemingly at random. <br/>
-5. The last challenge the player must overcome is to defeat two powerful monsters behind the fences. Once completed the fence will free the player.
+5. The last challenge the player must overcome is to defeat two powerful monsters behind the fences. Once completed the fence will free the player. <br/><br/>
+
+## Labels <br/>
+![Labels(1)](https://user-images.githubusercontent.com/91509500/201820738-1cbf8cde-b0d7-4746-bfde-6add26d0cc04.jpg)
+
+
