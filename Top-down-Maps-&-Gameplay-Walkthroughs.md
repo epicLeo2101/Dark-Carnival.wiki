@@ -16,7 +16,7 @@ I drew the layout of the map first and already made a few changes remaking it ag
 5. Once the player completed their goal. The player may now go through the door to beat the level. <br/> <br/>
 Secret: Underneath the water. There is a carousel with a power-up. When activated the Carousel will spin and 3 Range and 2 Melee enemies will attack. Finding a secret level. However, it'll be locked and it'll only open if you found two secrets in the level. <br/>
 
-![Secret](https://user-images.githubusercontent.com/91509500/201815557-1e4ec3f5-b755-45e9-bc77-aef417dbd561.jpg)
+![Secret jpg](https://user-images.githubusercontent.com/91509500/202066836-a8d92a76-ba26-4b7e-b087-37e4c3abad14.png)
 
 
 # Dragon Wagon Ride <br/>
