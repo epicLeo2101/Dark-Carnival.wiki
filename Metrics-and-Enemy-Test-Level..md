@@ -1,4 +1,4 @@
-### Basic Metrics <br/>
+# Basic Metrics <br/>
 I'll mention a brief common metric measurement for quake. It is important to know, but the metrics I'm measuring are different. Thus, if you like to know go and ahead and read, but if you're interested in the test I made to make my map skip this section. <br/> 
 
 1. Player Height: 56 Quake units, Player Width: 32 Quake units
@@ -9,7 +9,7 @@ I'll mention a brief common metric measurement for quake. It is important to kno
 6. The Big Top Standard size: 900 Quake unit Width, 760 Quake unit Height. 
 7. Players Speed: 64 Quake units per second. <br/>
 
-## Speed, Size, and Range <br/>
+# Speed, Size, and Range <br/>
 
 **Speed:** This is to test the speed of the roller coaster I'll make in Quake for the Carnival. The reasoning for this test is to measure the difficulty of the roller coaster ramming at the player. The conclusion of the result resulted in having the train set to 200 speed. Because damage can only be inflicted by being crushed. Therefore the rollercoaster will only be a nuisance if the player has to wait for it to pass slowly nor it'll feel any threatening. However, the player is still faster than the roller coaster. <br/>
  
@@ -21,7 +21,7 @@ I'll mention a brief common metric measurement for quake. It is important to kno
 **Range:** Because I can not make the target move and become a switch. I decided to test the range and determine how difficult it could be for the average player. The result ended up with a max distance of 1520 Quake units. Otherwise, the difficulty will slow down the flow of the game's pace. The game was meant to be fun and short not frustrating.<br/>
 ![Range Limint](https://user-images.githubusercontent.com/91509500/203189432-d1f84a3b-a176-460b-8d78-c63dde4dda75.png) <br/>
 
-## Enemies <br/>
+# Enemies <br/>
 This particular test is two simple things see if I can make **Invisible walls** and **Docile enemies** Wish I succeeded. I'll explain how briefly on the process. <br/> <br/>
 
 **Invisible Wall:** I accomplish it by making any wall into a func_wall and giving it a key name "alpha" set to 0.01 this makes the walls transparent. So the players won't kill the enemies behind their cages. Making the scenario unrewarded. Furthermore, so the players can look at the enemies and layout before engaging. Having a plan in mind. <br/>
