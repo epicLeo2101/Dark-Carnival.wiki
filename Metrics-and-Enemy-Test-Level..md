@@ -33,3 +33,4 @@ This particular test is two simple things see if I can make **Invisible walls** 
 
 **Docile enemies:** I accomplished this by giving them a key name "enemy" and setting it to 1. This makes them blind to the player unless they attack it. the enemies shown below are going to be played as customers waiting in line and employees behind the booth. <br/>
 ![Docile Enemies](https://user-images.githubusercontent.com/91509500/203190798-bbb8a128-7623-432e-b80c-a5166263f9f6.png)
+![Docile Enemies(1)](https://user-images.githubusercontent.com/91509500/203191040-c7899bb2-4792-43ea-8204-0a72d72f6e33.png)
