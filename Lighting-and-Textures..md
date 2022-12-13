@@ -19,3 +19,4 @@ For the ride section of the map, I again made it dim because I wanted to make it
 ***
 
 ![Before After (3)](https://user-images.githubusercontent.com/91509500/207422045-539cf79a-c50d-4ce8-8f39-2b25a03f5935.jpg)
+This part of the texturing was exhausting. I should have textured the cages despite being on the grey box face. Because I texture every individual bar, and the top and bottom parts of the cages. It was truly exhausting. I should have grouped the bars and cage foundations individually to make it easier for myself. Live and learn. As for the lighting, it was not too challenging. The only issue was because there are so many cages the bottom parts of this room won't light properly. So I placed lights inside the cages to make it a lantern but doesn't distracts the player.
