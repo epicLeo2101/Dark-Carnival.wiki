@@ -18,4 +18,4 @@ This change is minor, but it was necessary. During the Playtest, I witness playe
 
 ***
 ![Changes(1)](https://user-images.githubusercontent.com/91509500/207431886-a85b9ec3-bcc9-446e-9516-efd755ed4f5e.jpg)
-[Major Expansion]
+The Major change of the map is expanding the Petting Zoo section. I intend to scare the players about what cages will open and what will not. However, the space I was working on; proved to be too narrow and small. So I made the place bigger instead of a linear path. I decided to make it an arena. So when the player receives one of the strongest weapons, the beasts will be let loose. The grand final is fighting a Vore that broke in. Granting the player freedom to the last encounter. My focus here is to keep the players moving using cover and slipping through small paths to avoid conflict. I made sure that health and Ammo were plentiful and I made sure that the player can't camp up on the high ground. 
