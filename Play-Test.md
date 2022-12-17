@@ -16,4 +16,5 @@ The overall enjoyment of the map was relatively high. However, the main issues o
 
 ![Changes](https://user-images.githubusercontent.com/91509500/208266946-9ebab3e5-e3e1-407c-b205-c680e9518e37.png)
 ![Changes(3)](https://user-images.githubusercontent.com/91509500/208266950-63b46dd4-657f-4461-a9bc-08c474ea94d8.png)
-![Changes(4)](https://user-images.githubusercontent.com/91509500/208266956-8f5249cc-e324-4572-b11f-8e76d96c5428.png)
+![Changes(4)](https://user-images.githubusercontent.com/91509500/208266956-8f5249cc-e324-4572-b11f-8e76d96c5428.png) <br/>
+2. I place the clown face and an arrow is showing where they should be going next. Furthermore, I place a message to "Kill the clown" Hopefully, seeing the clown's face should give the player an idea of what to shoot.
