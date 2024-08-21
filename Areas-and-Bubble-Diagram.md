@@ -36,4 +36,6 @@ There will be another arena with angry employers fighting in a cafeteria and a m
 With both tickets, for you and your gun. You may now enter the tent to meet the Ringmaster in person, and he is not so happy to see you. This area will have a circular ring. Use to have animals balance on. Hoops, safety nets, and platforms will be elevated above. The spotlight will be shining in the middle of it all, with a crowd watching you.
 ### Gameplay <br/>
 This area will either be a big arena that will consist of 3 waves. To activate the horde, there will be 3 switches. The players will have to shoot the switch in order and survive. To kill the ringmaster or have the ringmaster be the boss fight. <br/>
+# Changes <br/>
+In the end, I have decided to cut the Carousel and have the Staff as secret rooms in each major part of the map. To condense an already ambitious and large map.
  
